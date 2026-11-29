@@ -1541,6 +1541,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 ### Remote desktop, virtualization and network monitoring
 <!-- verified: 2026-10-16 -->
 
+- [ALink RDP](https://alinkgram.com/rdp/) — Portable Windows Remote Desktop client with tabbed sessions and saved connection profiles. **Free · Windows 10/11 x64; unsigned executable; Windows RDP hosts need Pro, Enterprise or Server; optional usage statistics can be disabled.**
 - [RustDesk](https://rustdesk.com/) — Self-hostable remote desktop with end-to-end encryption and cross-platform clients. **Open source · public relay servers are rate-limited.**
 - [VirtualBox](https://www.virtualbox.org/) — General-purpose desktop hypervisor for running multiple guest operating systems. **Open source · guest support is limited on Apple Silicon.**
 - [UTM](https://mac.getutm.app/) — Friendly virtualization and emulation app for running VMs on macOS and iOS. **Open source · macOS/iOS only.**
