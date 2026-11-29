@@ -236,6 +236,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Felo](https://felo.ai/) — Multilingual AI search that turns answers into slides, mind maps and docs. **Limited free · about 5 Pro searches/day.**
 - [SearXNG](https://github.com/searxng/searxng) — Self-hosted metasearch engine that aggregates results and can add AI answers. **Open source · Free · Local/offline.**
 - [Exa](https://exa.ai/) — Semantic search API built for AI agents and retrieval pipelines rather than keyword queries. **Free credits · account required.**
+- [Keenable](https://keenable.ai/) — Web search and page fetch API for AI agents, with official SDKs, a CLI and a hosted MCP server. **Free tier · 100,000 requests/month with an API key.**
 - [Tavily](https://tavily.com/) — Real-time web search and extraction API designed for LLMs and agents. **Free credits · about 1,000 credits/month.**
 - [Arcmira](https://arcmira.com) — Searches indexed YouTube and podcast transcripts for timestamped quotes and source links. **Free tier · account required · 1,000 credits/month · newest 30 days withheld · first-page results only.**
 
