@@ -651,6 +651,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [CodeGeeX](https://codegeex.cn/) — Free VS Code and JetBrains assistant offering completion, explanation and translation across languages. **Free · Cloud-backed; UI and docs partly Chinese.**
 - [Trae](https://www.trae.ai/) — Free VS Code-based AI IDE with agentic editing. **Free tier · Limited free · Auto mode only, 5,000 autocompletions/month; paid plans from $20/mo.**
 - [SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) — Gives coding agents local engineering decision guides and runnable checks for building and auditing software. **Free · Open source · Local/offline · MIT code and CC BY 4.0 library · the included CLI needs Node.js 22.13 or newer.**
+- [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) — Floating Windows overlay that shows the remaining Codex quota and reset time while you work. **Free · Open source · Local/offline · MIT · Windows only · needs a ChatGPT-managed Codex sign-in.**
 
 ### AI terminal coding agents
 <!-- verified: 2026-10-16 -->
@@ -776,6 +777,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [hadolint](https://github.com/hadolint/hadolint) — Dockerfile linter enforcing best practices, deprecated instructions and common packaging mistakes. **Free · Open source · Local/offline.**
 - [tflint](https://github.com/terraform-linters/tflint) — Terraform and OpenTofu linter catching errors, deprecated syntax and naming-convention issues before apply. **Free · Open source · Local/offline.**
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) — Scans git history and other sources for leaked secrets such as API keys and credentials. **Free · Open source · Local/offline · AGPL-3.0; similar role to Gitleaks (already listed).**
+- [ScanMySaaS Repo Scanner](https://www.scanmysaas.com/repo-scan) — Read-only scan of a public GitHub repository for committed secrets, unsafe workflows, exposed client keys and missing database boundaries. **Free · no account for public scans · 5 scans per 10 minutes · reads up to 60 security-relevant files from one commit, not full Git history.**
 
 ### Regex, JSON, XML, YAML and data formats
 <!-- verified: 2026-10-16 -->
@@ -940,6 +942,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [tawk.to](https://www.tawk.to/) — Live chat widget and helpdesk you can add to any website. **Free · staffed agents and some add-ons are paid.**
 - [Buttondown](https://buttondown.com/) — Developer-friendly newsletter platform with a free allowance and a clean writing UI. **Free tier · subscriber and send caps on free.**
 - [Poptin](https://www.poptin.com/) — Builds website popups and signup forms, then sends email campaigns and automated follow-ups from the same account. **Free tier · account required · 250 active email contacts and 1,000 website visitors per month.**
+- [FairValid](https://fairvalid.com/) — Email verification and contact finder sharing one credit balance across address checks and FairMatch work-email lookups. **Free tier · account required · 300 credits/month with no rollover · 1 credit per valid/invalid check and 4 per new FairMatch contact · paid top-ups.**
 
 ### Social media scheduling and business automation
 
@@ -977,6 +980,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Simplenote](https://simplenote.com/) — Cross-platform note app where syncing, sharing, version history and backups are completely free. **Free.**
 - [Zim Desktop Wiki](https://zim-wiki.org/) — Free desktop wiki storing pages as plain-text files on your machine. **Open source · Local/offline · GPL-2.0.**
 - [LocArk](https://locark.com/) — Local-first personal workspace for Markdown notes, password records and a quick-capture Inbox across desktop and mobile. **Free tier · proprietary · core notes, password records and Inbox are free with up to two custom password templates · kanban and mind-map creation require Pro.**
+- [Plainer](https://plainer.app/) — Notes, documents, files, projects and a calendar in one workspace, with guest edits of the sample note kept in the browser. **Free tier · account for the full workspace · assistant use shares a free capacity pool · Pro is $8/month with its own allowance and still has daily and monthly caps.**
 
 ### Tasks, projects, calendars and habits
 <!-- verified: 2026-10-16 -->
@@ -1358,6 +1362,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [PDF2WEB](https://pdf2web.org/pdf-to-link/) — Turns a PDF into an expiring browser-reading link, with an optional password. **Free tier · no signup · 50 MiB per PDF · expiry from 1 to 168 hours.**
 - [PDF Fan](https://pdf.fan/pt-br/imagem-para-pdf/) — Combines and reorders JPG and PNG images into a single PDF using A4 or each image's dimensions. **Free · no account · up to 200 images and 25 MB per batch · images are processed in the browser, while a temporary copy of the finished PDF may be uploaded for download.**
 - [COIM Utility Kit — Merge PDFs](https://coim.uk/en/tools/merge) — Combines reordered PDFs and images into one PDF, with selectable paper size and margins for image pages. **Free · no account · merging runs in the browser without uploading files.**
+- [MusePDF](https://musepdf.app/) — Browser PDF suite with 75 local tools for merging, splitting, compressing, converting, signing and annotating. **Free · Local/offline · no account or watermark · Apache-2.0 core, though not every hosted feature is in the open-source release · optional cloud AI has 5 free uses/day.**
+- [Dudi PDF Editor](https://dudipdfeditor.in/) — Browser PDF toolkit for editing, merging, splitting, target-size compression, conversion, offline OCR and Indian ID/document formats. **Free · no signup or watermark for core tools · Local/offline · AI and cloud extras are separate.**
 
 ### OCR and document scanning
 <!-- verified: 2026-10-16 -->
@@ -1381,7 +1387,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [fre:ac](https://www.freac.org) — Free and open-source audio converter and CD ripper for MP3, AAC, FLAC, Opus and more, on all desktop platforms. **Free · Open source · GPL-2.0; includes CD ripper and tag editor.**
 - [Sigil](https://sigil-ebook.com) — Free, open-source multi-platform editor for EPUB 2 and EPUB 3 books with plugins, metadata and validation. **Free · Open source · GPLv3; Calibre already listed for ebook management/conversion.**
 - [Dofun CSV to TSV](https://dofuntools.com/csv/csv-to-tsv) — Converts CSV to TSV in the browser with configurable delimiters, quote characters and header handling. **Free · no account · fields containing a literal tab are rejected, and quoted multiline fields are not supported.**
-- [CTP Studios CSV Import Check](https://brayster302.gumroad.com/csv-import-check) — Finds duplicate IDs, blank IDs and uneven rows in CSV files. **Free · Local/offline · the public page runs a sample; checking your own CSV needs the free $0 Gumroad ZIP, which asks for an email at checkout.**
+- [CTP Studios CSV Import Check](https://brayster302.gumroad.com/csv-import-check) — Finds duplicate IDs, blank IDs and uneven rows in CSV files. **Free · Local/offline · check your own UTF-8 CSV in the browser without signing in. Files stay on your device. The optional offline ZIP requires an email at checkout.**
 
 ### Image conversion, compression and resizing
 <!-- verified: 2026-10-16 -->
@@ -1401,6 +1407,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [FujinAI Image Resizer](https://www.fujindeai.com/tools/resize-image) — Resizes product images to exact storefront dimensions using presets or custom pixels, with crop-to-fill or padding. **Free · no account for the standalone resizer · the rest of the FujinAI platform is paid.**
 - [ThumbGlance YouTube Thumbnail Resizer](https://thumbglance.com/youtube-thumbnail-resizer) — Resizes an image to YouTube thumbnail dimensions with Fit, Fill or Stretch and shows the encoded file size before JPG or PNG export. **Free · browser-local processing · no sign-up · JPG, PNG or WebP input up to 25 MiB and 40 megapixels · static images only.**
 - [ImageLean Web Image Optimizer](https://imagelean.com/web-image-optimizer) — Generates multiple WebP widths and matching `<picture>`/`srcset` markup from one image. **Free · no account · AVIF output depends on browser support · set the `sizes` value to match your actual layout.**
+- [Formatide SVG to JPG](https://formatide.com/svg-to-jpg) — Rasterises static SVGs to JPEG with a white or custom background, adjustable size and quality, batch ZIP downloads and an optional collage. **Free · no account · processed in the browser · up to 50 SVGs and 10 MB each · JPEG output is opaque.**
+- [ShotEasy](https://shoteasy.fun/) — Screenshot beautifier plus long-image, background-removal, compression, conversion, PDF and OCR tools in one browser workspace. **Free · Open source · ad-supported · image tools run locally; video and audio conversion depend on browser support.**
 
 ### QR codes, barcodes and text tools
 <!-- verified: 2026-10-16 -->
@@ -1438,6 +1446,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Crontab.guru](https://crontab.guru) — Free editor that explains cron schedule expressions in plain language as you edit them, with examples. **Free · Run by Cronitor (promotes paid monitoring), editor itself free with no signup.**
 - [RegExr](https://regexr.com) — Free browser-based regex tester for JavaScript and PHP/PCRE with live results, tests, cheatsheet and community patterns. **Free · Ad-supported; license not confirmed on official page so not labeled open-source. Distinct from Regex101 (already listed).**
 - [Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset#tracker) — Browser-local Codex weekly countdown with manual /status calibration, usage-versus-time progress and calendar export. **Free · no account, API key or card · Chinese interface; values stay in the browser and manual /status entry is required.**
+- [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) — Checks an address or domain against a 9,203-domain disposable-email blocklist and looks up its mail servers. **Free · no signup · server-backed lookup · flags disposable and non-receiving domains, but does not verify that a mailbox exists.**
 
 ### Archiving, compression and extraction
 <!-- verified: 2026-10-16 -->
@@ -1698,6 +1707,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [LingQ](https://www.lingq.com) — Free account tier for learning 53 languages from authentic content, turning unknown words into personal vocabulary lists. **Free tier · Free tier limited by active links; premium removes limits.**
 - [Memrise](https://www.memrise.com) — Free core courses with native-speaker video clips and spaced repetition. **Free tier · Offline packs and extra modes are paid.**
+- [LiveBridge Subtitle Translator](https://play.google.com/store/apps/details?id=local.livebridge.free) — Android app that shows translated captions alongside the recognised speech while you watch a video or livestream. **Free · Android 11+ · contains ads and in-app purchases · needs internet · audio capture must be allowed and automatic captions can lag or contain errors.**
 
 ### Quizzes, practice and educational simulators
 <!-- verified: 2026-10-16 -->
@@ -1709,6 +1719,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Seterra](https://www.seterra.com) — Free geography map quizzes with 400+ games on countries, capitals, flags, rivers and anatomy, on web and mobile. **Free.**
 - [JeopardyLabs](https://www.jeopardylabs.com) — Build and play Jeopardy-style quiz games online for free with no registration, from millions of shared templates. **Free.**
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
+- [副精选副业 Side-Hustle Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
 
 ### Tutoring and homework help
 <!-- verified: 2026-10-16 -->
