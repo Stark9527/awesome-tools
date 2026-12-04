@@ -1719,7 +1719,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Seterra](https://www.seterra.com) — Free geography map quizzes with 400+ games on countries, capitals, flags, rivers and anatomy, on web and mobile. **Free.**
 - [JeopardyLabs](https://www.jeopardylabs.com) — Build and play Jeopardy-style quiz games online for free with no registration, from millions of shared templates. **Free.**
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
-- [副精选副业 Side-Hustle Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
+- [Jingxuan Fuye — Side-Project Direction Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
 
 ### Tutoring and homework help
 <!-- verified: 2026-10-16 -->
@@ -1803,6 +1803,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [data.gov](https://data.gov/) — Official catalogue of datasets published by the United States federal government. **Free · quality and formats vary by agency.**
 - [Google Dataset Search](https://datasetsearch.research.google.com/) — Search engine indexing dataset metadata across thousands of repositories. **Free · hosting and licensing vary by source.**
 - [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) — Topic-grouped index of high-quality open datasets across every domain. **Open source · Free.**
+- [TypeMatchup Type-Effectiveness Dataset](https://github.com/lincyang720/type-chart-calculator/tree/main/dataset) — MIT-licensed CSV and JSON tables covering all 171 single- and dual-type defensive profiles in Pokémon Generations 6–9, with a reproducible generator and CLI. **Free · Open source · Local/offline · covers type effectiveness only, not stats, abilities, items or damage calculation.**
 
 ### Maps and geographic utilities
 
